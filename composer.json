@@ -24,7 +24,7 @@
         "source": "https://github.com/wintercms/wn-ignition-plugin"
     },
     "require": {
-        "composer/installers": "~1.0",
+        "composer/installers": "~1.0 || ^2.4",
         "spatie/laravel-ignition": "^1.4|^2.9.1"
     },
     "extra": {
